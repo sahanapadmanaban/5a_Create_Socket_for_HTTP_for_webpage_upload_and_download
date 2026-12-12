@@ -16,7 +16,7 @@ To write a PYTHON program for socket for HTTP for web page upload and download
 6.Stop the program
 <BR>
 ## Program 
-## server
+## server.py
 ```
 
 import socket
@@ -53,7 +53,7 @@ conn.close()
 s.close()
 
 ```
-## client
+## client.py
 ```
 
 import socket
@@ -96,14 +96,22 @@ print("Webpage opened in browser!")
 
 s.close()
 
-
+```
+## index.html
+```
+<html>
+<head>
+    <title>My Webpage</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p>HTTP Socket Programming</p>
+</body>
+</html>
 ```
 ## OUTPUT
-<img width="596" height="311" alt="image" src="https://github.com/user-attachments/assets/d3b41182-8d63-4352-80e2-0df31345aed1" />
-
-<img width="613" height="291" alt="image" src="https://github.com/user-attachments/assets/6b9aa482-05f1-4482-a863-76f91e4c1ab4" />
-
-<img width="688" height="468" alt="image" src="https://github.com/user-attachments/assets/31cd2299-e830-4ebc-b50c-ef5397904c4e" />
+<img width="1921" height="1080" alt="image" src="https://github.com/user-attachments/assets/e5e72efa-bab1-4daf-b8e1-ff1c205cb93c" />
+<img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/5f7eca41-157d-4f2a-bc61-1aee3dbb379d" />
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
